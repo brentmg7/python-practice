@@ -25,3 +25,4 @@ uv run pytest -k fizzbuzz                # run one exercise's tests
 | # | Exercise | Topic |
 |---|----------|-------|
 | 001 | [FizzBuzz](exercises/ex001_fizzbuzz.py) | control flow, modulo |
+| 002 | [Count Vowels](exercises/ex002_count_vowels.py) | command structure

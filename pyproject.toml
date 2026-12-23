@@ -1,0 +1,15 @@
+[project]
+name = "python-practice"
+version = "0.1.0"
+description = "Python practice exercises while learning the language"
+requires-python = ">=3.15"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
